@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ISHANT. — Security &amp; 3D Web Portfolio</title>
+    <meta
+      name="description"
+      content="Interactive 3D portfolio of Ishant — Cybersecurity Researcher, Python CLI Toolmaker, and Three.js WebGL Developer."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23020617'/%3E%3Cpath d='M32 10 L50 18 V32 C50 43 42 51 32 54 C22 51 14 43 14 32 V18 Z' fill='none' stroke='%230ea5e9' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23f59e0b'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-DsIWl7Zn.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BAmL2NYN.css">
+  </head>
+  <body>
+    <!-- Persistent Top Chrome -->
+    <header class="hud-top">
+      <a href="#act-cosmic" class="wordmark" id="nav-logo">ISHANT.</a>
+
+      <nav class="pill-nav" id="pill-nav" aria-label="Primary Navigation">
+        <a href="#act-cosmic">Intro</a>
+        <a href="#why-me">Why Me</a>
+        <a href="#act-studio">Studio</a>
+        <a href="#act-editorial">Showcase</a>
+        <a href="#contact-footer">Contact</a>
+      </nav>
+
+      <div class="hud-top-right">
+        <button class="theme-pill" id="theme-toggle" title="Switch Theme">
+          <span id="theme-icon">☀️</span>
+          <span id="theme-label">White</span>
+        </button>
+        <div class="scroll-needle-wrap" title="Scroll Progress">
+          <div class="scroll-needle-track">
+            <div class="scroll-needle-fill" id="scroll-needle"></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Persistent Bottom Micro-Chrome -->
+    <div class="hud-bottom-left" id="hud-caption">Ishant &bull; India</div>
+    <a
+      href="https://github.com/parjapatuishant-lgtm"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="hud-bottom-right"
+      id="hud-cta"
+    >
+      Let's Talk &rarr;
+    </a>
+
+    <!-- ACT 1: DARK COSMIC PARTICLE GLOBE & CONSTELLATION -->
+    <section id="act-cosmic" class="act-cosmic">
+      <canvas id="cosmic-canvas" class="cosmic-canvas"></canvas>
+
+      <div class="cosmic-beats">
+        <!-- Beat 1: Hero -->
+        <div class="beat beat-hero">
+          <span class="beat-kicker">CYBERSECURITY &bull; 3D WEBGL</span>
+          <h1 class="giant-title">ISHANT.</h1>
+          <p class="beat-sub">
+            Building practical security tools, recon CLIs, and interactive 3D web worlds.
+          </p>
+          <button type="button" class="scroll-cue" id="scroll-enter-btn">SCROLL TO ENTER &darr;</button>
+        </div>
+
+        <!-- Beat 2: WHY ME? Constellation -->
+        <div class="beat beat-constellation" id="why-me">
+          <span class="beat-kicker">WHY ME?</span>
+          <div class="constellation-bar">
+            <button type="button" class="c-node active" data-info="Passive DNS-over-HTTPS, SPF/DMARC checks &amp; crt.sh subdomain hunting." data-target="#act-studio" data-view="web">
+              <span class="c-dot"></span>
+              <strong>Recon</strong>
+              <small>DNS &amp; OSINT</small>
+            </button>
+            <div class="c-line"></div>
+            <button type="button" class="c-node" data-info="Fast multi-threaded TCP connect scanning with service banner grabbing." data-target="#act-studio" data-view="cyberhunter">
+              <span class="c-dot"></span>
+              <strong>Ports</strong>
+              <small>TCP Scanning</small>
+            </button>
+            <div class="c-line"></div>
+            <button type="button" class="c-node" data-info="TLS 1.3 cipher checks, cert expiry alerts &amp; A+ to F HTTP header grading." data-target="#act-studio" data-view="cyberhunter">
+              <span class="c-dot"></span>
+              <strong>Audit</strong>
+              <small>TLS &amp; Headers</small>
+            </button>
+            <div class="c-line"></div>
+            <button type="button" class="c-node" data-info="Procedural Three.js 3D worlds, shaders &amp; Web Audio API synthesis." data-target="#act-studio" data-view="games">
+              <span class="c-dot"></span>
+              <strong>3D Web</strong>
+              <small>Three.js</small>
+            </button>
+            <div class="c-line"></div>
+            <button type="button" class="c-node" data-info="Automated Vite builds, unit tests &amp; GitHub Actions Pages deployments." data-target="#act-editorial" data-view="">
+              <span class="c-dot"></span>
+              <strong>Ship</strong>
+              <small>GitHub CI/CD</small>
+            </button>
+          </div>
+          <p class="constellation-detail" id="constellation-detail">
+            Passive DNS-over-HTTPS, SPF/DMARC checks &amp; crt.sh subdomain hunting.
+          </p>
+          <h2 class="statement-title">I BUILD PRACTICAL SECURITY &amp; 3D SYSTEMS.</h2>
+        </div>
+
+        <!-- Beat 3: FROM INDIA / BY DAY & BY NIGHT -->
+        <div class="beat beat-city">
+          <span class="beat-kicker">FROM INDIA</span>
+          <div class="day-night-split">
+            <a href="#act-studio" class="dn-block" data-studio-view="cyberhunter" id="dn-day-btn">
+              <span class="dn-tag">BY DAY</span>
+              <h3>I AUDIT &amp; SECURE</h3>
+              <p>Zero-dependency Python recon, SSL/TLS posture checks, and bug bounty tooling.</p>
+            </a>
+            <a href="#act-studio" class="dn-block amber" data-studio-view="games" id="dn-night-btn">
+              <span class="dn-tag">BY NIGHT</span>
+              <h3>I CREATE 3D WORLDS</h3>
+              <p>Procedural WebGL games, shaders, and interactive browser experiences.</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT 2: INTERACTIVE 3D STUDIO ROOM TOUR -->
+    <section id="act-studio" class="act-studio">
+      <canvas id="studio-canvas" class="studio-canvas"></canvas>
+
+      <div class="studio-overlay-top">
+        <div>
+          <span class="beat-kicker">INTERACTIVE 3D ROOM</span>
+          <h2 class="studio-title">COME IN.</h2>
+        </div>
+        <button class="studio-light-btn" id="studio-light-btn">🌙 Night Lamp</button>
+      </div>
+
+      <!-- Studio Prop Info Card -->
+      <div class="studio-info-card" id="studio-info-card">
+        <span class="studio-prop-tag" id="studio-prop-tag">STUDIO OVERVIEW</span>
+        <h3 id="studio-prop-title">Inside Ishant's Workspace</h3>
+        <p id="studio-prop-desc">
+          Click any station below to move the 3D camera around the room and inspect my live
+          projects, tools, and engineering stack.
+        </p>
+        <div id="studio-prop-action"></div>
+      </div>
+
+      <!-- Horizontal Bottom Room Stepper -->
+      <div class="studio-stepper" role="tablist" aria-label="3D Studio Room Stations">
+        <button class="step-pill active" data-view="overview" id="step-overview">Overview</button>
+        <button class="step-pill" data-view="cyberhunter" id="step-cyberhunter">CyberHunter CLI</button>
+        <button class="step-pill" data-view="games" id="step-games">Apex Horizon 3D</button>
+        <button class="step-pill" data-view="web" id="step-web">CyberHunter Web</button>
+        <button class="step-pill" data-view="about" id="step-about">About &amp; Stack</button>
+      </div>
+    </section>
+
+    <!-- ACT 3: BRIGHT EDITORIAL BENTO & 3D PLAYING CARD -->
+    <section id="act-editorial" class="act-editorial">
+      <div class="editorial-container">
+        <!-- Floating 3D Tilted Social / Project Cards -->
+        <div class="floating-cards-row">
+          <a
+            href="https://github.com/parjapatuishant-lgtm"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="tilt-card card-blue"
+          >
+            <span class="tilt-icon">GH</span>
+            <strong>GitHub</strong>
+            <small>@parjapatuishant-lgtm</small>
+          </a>
+          <a
+            href="https://parjapatuishant-lgtm.github.io/cyberhunter-web/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="tilt-card card-sunset"
+          >
+            <span class="tilt-icon">🛡️</span>
+            <strong>CyberHunter Web</strong>
+            <small>Live OSINT Workbench</small>
+          </a>
+          <a
+            href="https://parjapatuishant-lgtm.github.io/apex-horizon-3d/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="tilt-card card-cream"
+          >
+            <span class="tilt-icon">&lt;/&gt;</span>
+            <strong>Apex Horizon 3D</strong>
+            <small>Playable WebGL Racer</small>
+          </a>
+        </div>
+
+        <!-- Jack of All Trades Split Layout -->
+        <div class="jack-split">
+          <!-- Left: 3D Flippable Playing Card -->
+          <div class="playing-card-wrap">
+            <div class="playing-card" id="playing-card" tabindex="0" role="button" aria-label="Flip 3D Playing Card">
+              <div class="card-face card-front">
+                <div class="card-corner top"><span>J</span><small>♠</small></div>
+                <div class="card-emblem">
+                  <img src="./avatar.jpg" alt="Ishant Emblem" />
+                  <span>JACK OF ALL TRADES</span>
+                </div>
+                <div class="card-corner bottom"><span>J</span><small>♠</small></div>
+              </div>
+              <div class="card-face card-back">
+                <div class="mandala-ring">
+                  <span class="back-label">MASTER OF ONE.</span>
+                  <small>Security &amp; 3D Web</small>
+                </div>
+              </div>
+            </div>
+            <p class="flip-hint">Click card to flip in 3D</p>
+          </div>
+
+          <!-- Right: Filterable Color-Blocked Bento Grid -->
+          <div class="bento-area">
+            <div class="bento-hero-block">
+              <h2>Jack of all trades</h2>
+              <p>Security auditing, Python CLI automation, and interactive Three.js worlds.</p>
+            </div>
+
+            <div class="bento-filters" role="tablist">
+              <button class="filter-pill active" data-filter="all" id="flt-all">All</button>
+              <button class="filter-pill" data-filter="security" id="flt-security">Security</button>
+              <button class="filter-pill" data-filter="3d" id="flt-3d">3D &amp; WebGL</button>
+              <button class="filter-pill" data-filter="cli" id="flt-cli">CLI Tools</button>
+            </div>
+
+            <div class="bento-grid" id="bento-grid">
+              <a
+                href="https://github.com/parjapatuishant-lgtm/cyberhunter"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="bento-tile tile-amber span-2"
+                data-cats="security cli"
+              >
+                <span class="tile-kicker">PYTHON CLI &bull; WIKI</span>
+                <h3>I secure systems</h3>
+                <p>CyberHunter (Ishant Hunter): TCP ports, SSL/TLS, HTTP headers, DNS, RDAP &amp; path recon.</p>
+              </a>
+
+              <a
+                href="https://parjapatuishant-lgtm.github.io/apex-horizon-3d/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="bento-tile tile-blue"
+                data-cats="3d"
+              >
+                <div class="orb"></div>
+                <h3>I create</h3>
+                <p>Apex Horizon 3D racing game in Three.js.</p>
+              </a>
+
+              <a
+                href="https://parjapatuishant-lgtm.github.io/cyberhunter-web/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="bento-tile tile-crimson span-2"
+                data-cats="security"
+              >
+                <span class="tile-kicker">LIVE WEB WORKBENCH</span>
+                <h3>Security will be key.</h3>
+                <div class="mini-slots">
+                  <span>DoH DNS</span>
+                  <span>OSV CVE</span>
+                  <span>JWT Audit</span>
+                  <span>Dorks</span>
+                </div>
+              </a>
+
+              <a
+                href="https://github.com/parjapatuishant-lgtm?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="bento-tile tile-cobalt"
+                data-cats="security 3d cli"
+                id="bento-repos-tile"
+              >
+                <span class="big-stat">4+</span>
+                <p>Live GitHub &amp; Pages Deployments &rarr;</p>
+              </a>
+
+              <a
+                href="https://github.com/parjapatuishant-lgtm"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="bento-tile tile-orange"
+                data-cats="security 3d cli"
+              >
+                <div class="geo-circle"></div>
+                <h3>You?</h3>
+                <p>Let's collaborate on GitHub &rarr;</p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer / Contact -->
+      <footer id="contact-footer" class="editorial-footer">
+        <div class="editorial-container footer-row">
+          <div>
+            <strong>ISHANT.</strong> &mdash; Cybersecurity &amp; 3D Web Developer
+          </div>
+          <div class="footer-actions">
+            <button class="copy-cmd-btn" id="copy-clone-btn">Copy CyberHunter Clone Cmd</button>
+            <span id="copy-toast" class="copy-toast"></span>
+          </div>
+        </div>
+      </footer>
+    </section>
+
+  </body>
+</html>
