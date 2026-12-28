@@ -19,8 +19,8 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-DsIWl7Zn.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BAmL2NYN.css">
+    <script type="module" crossorigin src="./assets/index-QqLr2dRx.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DNsCTB_F.css">
   </head>
   <body>
     <!-- Persistent Top Chrome -->
@@ -67,12 +67,23 @@
       <div class="cosmic-beats">
         <!-- Beat 1: Hero -->
         <div class="beat beat-hero">
-          <span class="beat-kicker">CYBERSECURITY &bull; 3D WEBGL</span>
-          <h1 class="giant-title">ISHANT.</h1>
-          <p class="beat-sub">
-            Building practical security tools, recon CLIs, and interactive 3D web worlds.
-          </p>
-          <button type="button" class="scroll-cue" id="scroll-enter-btn">SCROLL TO ENTER &darr;</button>
+          <div class="hero-split">
+            <div class="hero-text">
+              <span class="beat-kicker">CYBERSECURITY &bull; 3D WEBGL</span>
+              <h1 class="giant-title">ISHANT.</h1>
+              <p class="beat-sub">
+                Building practical security tools, recon CLIs, and interactive 3D web worlds.
+              </p>
+              <button type="button" class="scroll-cue" id="scroll-enter-btn">SCROLL TO ENTER &darr;</button>
+            </div>
+            <div class="hero-photo-card" id="hero-photo-card" title="Click to replay reveal">
+              <div class="hero-photo-frame">
+                <img src="./ishant-bike.png" alt="Ishant" class="hero-photo-img" id="hero-photo-img" />
+                <canvas id="hero-reveal-canvas" class="hero-reveal-canvas"></canvas>
+                <div class="hero-reveal-badge" id="hero-reveal-badge">LOADING 0%</div>
+              </div>
+            </div>
+          </div>
         </div>
 
         <!-- Beat 2: WHY ME? Constellation -->
